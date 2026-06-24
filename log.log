@@ -1,0 +1,64 @@
+root@yaobo:/data/rust/cargo/bin# ./espup install  --targets "all" --log-level debug --export-file ./export-esp.sh
+[debug]: connecting to crates.io:443 at 13.226.255.114:443
+[debug]: No cached session for DnsName("crates.io")
+[debug]: Not resuming any session
+[debug]: Using ciphersuite TLS13_AES_128_GCM_SHA256
+[debug]: Not resuming
+[debug]: TLS1.3 encrypted extensions: [ServerNameAck]
+[debug]: ALPN protocol is None
+[debug]: created stream: Stream(RustlsStream)
+[debug]: sending request GET https://crates.io/api/v1/crates/espup/versions
+[debug]: writing prelude: GET /api/v1/crates/espup/versions HTTP/1.1
+Host: crates.io
+User-Agent: ureq/2.12.1
+Accept: */*
+accept-encoding: gzip
+[debug]: Chunked body in response
+[debug]: response 200 to GET https://crates.io/api/v1/crates/espup/versions
+[debug]: dropping stream: Stream(RustlsStream)
+[info]: Installing the Espressif Rust ecosystem
+[debug]: Querying GitHub API: 'https://api.github.com/repos/esp-rs/rust-build/releases/latest'
+[debug]: starting new connection: https://api.github.com/
+[debug]: Parsing Xtensa Rust version: 1.84.0.0
+[debug]: Querying GitHub API: 'https://api.github.com/repos/esp-rs/rust-build/releases?page=1&per_page=100'
+[debug]: starting new connection: https://api.github.com/
+[debug]: Latest Xtensa Rust version: 1.84.0.0
+[debug]: Arguments:
+            - Export file: "/data/rust/cargo/bin/./export-esp.sh"
+            - Host triple: x86_64-unknown-linux-gnu
+            - LLVM Toolchain: Llvm { extended: false, file_name_libs: Some("libs-clang-esp-18.1.2_20240912-x86_64-linux-gnu.tar.xz"), file_name_full: None, host_triple: X86_64UnknownLinuxGnu, path: "/data/rust/rustup/toolchains/esp/xtensa-esp32-elf-clang/esp-18.1.2_20240912", repository_url: "https://github.com/espressif/llvm-project/releases/download/esp-18.1.2_20240912", version: "esp-18.1.2_20240912" }
+            - Nightly version: "nightly"
+            - Rust Toolchain: Some(XtensaRust { cargo_home: "/data/rust/cargo", dist_file: "rust-1.84.0.0-x86_64-unknown-linux-gnu.tar.xz", dist_url: "https://github.com/esp-rs/rust-build/releases/download/v1.84.0.0/rust-1.84.0.0-x86_64-unknown-linux-gnu.tar.xz", host_triple: "x86_64-unknown-linux-gnu", path: "/data/rust/rustup/toolchains/esp", rustup_home: "/data/rust/rustup", src_dist_file: "rust-src-1.84.0.0.tar.xz", src_dist_url: "https://github.com/esp-rs/rust-build/releases/download/v1.84.0.0/rust-src-1.84.0.0.tar.xz", toolchain_destination: "/data/rust/rustup/toolchains/esp", version: "1.84.0.0" })
+            - Skip version parsing: false
+            - Targets: {ESP32H2, ESP32C3, ESP32P4, ESP32S3, ESP32C2, ESP32C6, ESP32, ESP32S2}
+            - Toolchain path: "/data/rust/rustup/toolchains/esp"
+            - Toolchain version: None
+[info]: Checking Rust installation
+[warn]: Previous installation of LLVM exists in: '/data/rust/rustup/toolchains/esp/xtensa-esp32-elf-clang/esp-18.1.2_20240912'. Reusing this installation
+[info]: Installing GCC (xtensa-esp-elf)
+[debug]: GCC path: /data/rust/rustup/toolchains/esp/xtensa-esp-elf/esp-14.2.0_20240906
+[warn]: Previous installation of GCC exists in: '/data/rust/rustup/toolchains/esp/xtensa-esp-elf/esp-14.2.0_20240906'. Reusing this installation
+[info]: Installing RISC-V Rust targets ('riscv32imc-unknown-none-elf', 'riscv32imac-unknown-none-elf' and 'riscv32imafc-unknown-none-elf') for 'nightly' toolchain
+[info]: Creating symlink between '/data/rust/rustup/toolchains/esp/xtensa-esp32-elf-clang/esp-18.1.2_20240912/esp-clang/lib' and '/root/.espup/esp-clang'
+[warn]: Failed to detect version of Xtensa Rust, reinstalling it
+[info]: Uninstalling Xtensa Rust toolchain
+[info]: Installing Xtensa Rust 1.84.0.0 toolchain
+[debug]: starting new connection: https://github.com/
+[debug]: redirecting 'https://github.com/esp-rs/rust-build/releases/download/v1.84.0.0/rust-src-1.84.0.0.tar.xz' to 'https://objects.githubusercontent.com/github-production-release-asset-2e65be/404564617/15b0cd57-a21b-4d85-a9f1-4ebca64861be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250223T093752Z&X-Amz-Expires=300&X-Amz-Signature=8d0a17af82a0cc8fc42b2bff774c7f1a3896a7303f006a83f5590e6a399ebbb3&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Drust-src-1.84.0.0.tar.xz&response-content-type=application%2Foctet-stream'
+[debug]: starting new connection: https://objects.githubusercontent.com/
+[info]: All downloads complete
+[debug]: Extracting tar.xz file to '/data/rust/rustup/tmp/.tmpjKLXNL'
+[debug]: starting new connection: https://github.com/
+[debug]: redirecting 'https://github.com/esp-rs/rust-build/releases/download/v1.84.0.0/rust-1.84.0.0-x86_64-unknown-linux-gnu.tar.xz' to 'https://objects.githubusercontent.com/github-production-release-asset-2e65be/404564617/81a45ce9-3aed-4b96-a2e9-f21111fe176d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250223T093853Z&X-Amz-Expires=300&X-Amz-Signature=aab4285d6b6c09afba0504614c7ee29b6469311b70361570ea82ee9a94cf38d4&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Drust-1.84.0.0-x86_64-unknown-linux-gnu.tar.xz&response-content-type=application%2Foctet-stream'
+[debug]: starting new connection: https://objects.githubusercontent.com/
+[info]: All downloads complete
+[debug]: Extracting tar.xz file to '/data/rust/rustup/tmp/.tmpjKLXNL'
+[info]: Installing 'rust' component for Xtensa Rust toolchain
+[info]: Installing 'rust-src' component for Xtensa Rust toolchain
+[debug]: Creating export file
+[info]: Installation successfully completed!
+
+        To get started, you need to set up some environment variables by running: '. /data/rust/cargo/bin/./export-esp.sh'
+        This step must be done every time you open a new terminal.
+            See other methods for setting the environment in https://esp-rs.github.io/book/installation/riscv-and-xtensa.html#3-set-up-the-environment-variables
+root@yaobo:/data/rust/cargo/bin#
